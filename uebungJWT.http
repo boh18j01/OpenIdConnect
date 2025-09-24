@@ -1,0 +1,6 @@
+@uebungJWT_HostAddress = http://localhost:5223
+
+GET {{uebungJWT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
